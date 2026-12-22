@@ -3,164 +3,210 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Operator Pages — We don't promise anything we prove it.</title>
-  <meta name="description" content="Deterministic tools for field operators. QuantumGuard evidence verification. Offline. PASS / FAIL / INDETERMINATE. Pay once." />
-  <link rel="canonical" href="https://operatorpages.com/" />
-  <meta property="og:title" content="Operator Pages — Evidence over claims" />
-  <meta property="og:description" content="QuantumGuard + Operator Pack. Offline verification." />
+  <title>Operator Pages — Proof Not Promise</title>
+  <meta name="description" content="Offline deterministic tools for operators. QuantumGuard evidence verification. PASS · FAIL · INDETERMINATE. Pay once. No SaaS." />
+  <meta property="og:title" content="Operator Pages — We don't promise anything we prove it." />
+  <meta property="og:description" content="Deterministic offline evidence tools. QuantumGuard CONTRACT-v1. Three answers only." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://operatorpages.com/" />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Operator Pages — Evidence over claims" />
-  <meta name="twitter:description" content="QuantumGuard + Operator Pack. Offline." />
-  <link rel="stylesheet" href="css/site.css" />
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --green: #3fb950;
+      --red: #f85149;
+      --yellow: #d29922;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    .container { max-width: 880px; margin: 0 auto; padding: 0 24px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 20px 0;
+    }
+    .logo { font-weight: 600; font-size: 18px; letter-spacing: -0.02em; }
+    .logo span { color: var(--accent); }
+    main { padding: 64px 0; }
+    h1 {
+      font-size: clamp(36px, 6vw, 52px);
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .tagline { font-size: 18px; color: var(--muted); margin-bottom: 32px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .pill {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .pill.on { color: var(--text); border-color: var(--accent); }
+    .price-row { display: flex; flex-wrap: wrap; gap: 16px; margin: 32px 0; }
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 20px;
+      flex: 1;
+      min-width: 180px;
+    }
+    .price-card strong { font-size: 28px; display: block; }
+    .price-card span { color: var(--muted); font-size: 14px; }
+    .btn {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 24px;
+      border-radius: 6px;
+      font-weight: 500;
+      margin-top: 8px;
+    }
+    .btn:hover { opacity: 0.9; }
+    section { margin: 72px 0; }
+    h2 { font-size: 28px; font-weight: 600; margin-bottom: 16px; letter-spacing: -0.02em; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .verdicts { display: flex; gap: 12px; margin: 16px 0; font-weight: 600; }
+    .v-pass { color: var(--green); }
+    .v-fail { color: var(--red); }
+    .v-ind { color: var(--yellow); }
+    .steps { list-style: none; counter-reset: step; }
+    .steps li {
+      counter-increment: step;
+      margin-bottom: 16px;
+      padding-left: 40px;
+      position: relative;
+    }
+    .steps li::before {
+      content: counter(step);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 28px;
+      height: 28px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    a { color: var(--accent); }
+    code { background: var(--surface); padding: 2px 6px; border-radius: 4px; font-size: 0.95em; }
+  </style>
 </head>
 <body>
   <header>
-    <div class="container nav">
-      <a href="./" class="logo">Operator <span>Pages</span></a>
-      <nav class="nav-links">
-        <a href="products/">Products</a>
-        <a href="products/quantumguard.html">QuantumGuard</a>
-        <a href="docs/">Docs</a>
-        <a href="faq.html">FAQ</a>
-        <a href="access.html">Access</a>
-        <a class="nav-cta" href="mailto:danpennic@gmail.com" target="_blank" rel="noopener">Contact</a>
-      </nav>
+    <div class="container">
+      <div class="logo">Operator <span>Pages</span></div>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <div class="container">
-        <h1>We don’t promise<br>anything we prove it.</h1>
-        <p class="tagline">Deterministic tools for operators who need evidence, not claims.</p>
-        <div class="pill-row">
-          <span class="pill on">Offline</span>
-          <span class="pill on">Deterministic</span>
-          <span class="pill on">From $49 · pay once</span>
-          <span class="pill">No SaaS lock-in</span>
+  <main class="container">
+    <section>
+      <h1>We don’t promise<br>anything we prove it.</h1>
+      <p class="tagline">Deterministic offline tools for operators who need evidence, not claims.</p>
+      <div class="pills">
+        <span class="pill on">Offline</span>
+        <span class="pill on">Deterministic</span>
+        <span class="pill on">Pay once</span>
+        <span class="pill">No SaaS lock-in</span>
+      </div>
+      <div class="price-row">
+        <div class="price-card">
+          <strong>$49</strong>
+          <span>Operator · pay once</span>
         </div>
-        <div class="price-block">
-          <div class="price">$49<span>Operator · pay once</span></div>
+        <div class="price-card">
+          <strong>$149</strong>
+          <span>Command · pay once</span>
         </div>
-        <div>
-          <p class="cta-sub">Checkout: <a class="ext" href="https://buy.stripe.com/4gMcN6b5wcot9FhfsR0ZW0b" target="_blank" rel="noopener">Operator $49</a> · <a class="ext" href="https://buy.stripe.com/fZu14o5Lc4W1bNp5Sh0ZW09" target="_blank" rel="noopener">Command $149</a> · <a class="ext" href="https://buy.stripe.com/28E9AUflMgEJ3gT4Od0ZW0a" target="_blank" rel="noopener">Agency $399</a> · <a class="ext" href="https://buy.stripe.com/aFa9AUflM0FL7x9fsR0ZW07" target="_blank" rel="noopener">Foundry $790</a> · pay once</p>
-          <a href="mailto:danpennic@gmail.com" class="cta" target="_blank" rel="noopener">Contact to buy</a>
-          <p class="cta-sub">Operator $49 / Command $149 / Agency $399 / Foundry $790 · pay once · access is manual</p>
-          <a href="products/quantumguard.html" class="cta-secondary">QuantumGuard Operator Pack details →</a>
+        <div class="price-card">
+          <strong>$399</strong>
+          <span>Agency · pay once</span>
+        </div>
+        <div class="price-card">
+          <strong>$790</strong>
+          <span>Foundry · pay once</span>
         </div>
       </div>
+      <a class="btn" href="mailto:danpennic@gmail.com">Contact to buy</a>
     </section>
 
     <section>
-      <div class="container">
-        <h2>Featured: QuantumGuard</h2>
-        <div class="card">
-          <span class="badge">Operator Pack</span>
-          <h3>Single verifier. Three answers only.</h3>
-          <p style="margin-bottom:14px">
-            Offline evidence verification under frozen <strong style="color:var(--white)">CONTRACT-v1</strong>.
-            No network. No wall-clock. No external trust inside the verifier.
-          </p>
-          <p style="margin-bottom:14px">
-            <span class="verdict v-pass">PASS</span> ·
-            <span class="verdict v-fail">FAIL</span> ·
-            <span class="verdict v-ind">INDETERMINATE</span>
-          </p>
-          <p style="margin-bottom:16px"><strong style="color:var(--white)">Operator Pages + QuantumGuard</strong> · unsigned binaries + SHA256SUMS.txt, air-gap runbook, LICENSE.json, support</p>
-          <a class="ext" href="products/quantumguard.html">Full details →</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <h2>How it works</h2>
-        <ol class="steps">
-          <li><strong style="color:var(--white)">Seal work offline</strong> — tools emit CONTRACT-v1 evidence packs in the field.</li>
-          <li><strong style="color:var(--white)">Verify offline</strong> — <code>qg verify</code> returns PASS, FAIL, or INDETERMINATE. Nothing else.</li>
-          <li><strong style="color:var(--white)">Own the proof</strong> — Operator Pack materials + yearly QuantumGuard access.</li>
-        </ol>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <h2>Built for operators who ship work that has to stand up.</h2>
-        <div class="features grid-2">
-          <div class="feature">
-            <h3>Evidence over promises</h3>
-            <p>Every claim is backed by sealed, verifiable output. No marketing theater.</p>
-          </div>
-          <div class="feature">
-            <h3>Local-first & deterministic</h3>
-            <p>Same inputs → same verdict. Runs without DNS, cloud, or phone home.</p>
-          </div>
-          <div class="feature">
-            <h3>Clear commercial terms</h3>
-            <p>Operator Pages + QuantumGuard via Stripe. No SaaS lock-in on the verifier.</p>
-          </div>
-          <div class="feature">
-            <h3>Field stack</h3>
-            <p>Quoting, sealing, media, close-out, lifecycle — all QuantumGuard-compatible.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <h2>Product line</h2>
-        <div class="grid-2">
-          <div class="card">
-            <span class="badge">Featured</span>
-            <h3>QuantumGuard</h3>
-            <p>Verifier + Operator Pack.</p>
-            <a class="ext" href="products/quantumguard.html">Details →</a>
-          </div>
-          <div class="card">
-            <span class="badge">New</span>
-            <h3>MediaSeal</h3>
-            <p>Media evidence hasher + sealer. From $69.</p>
-            <a class="ext" href="products/mediaseal.html">Details →</a>
-          </div>
-          <div class="card">
-            <span class="badge muted">Open</span>
-            <h3>VeriQuote · FieldSeal · CloseSeal</h3>
-            <p>Local-first field tools. Source on GitHub.</p>
-            <a class="ext" href="products/">Catalog →</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="proof">
-      <div class="container">
-        <h2>Proof is the product.</h2>
-        <p>
-          Done with tools that talk a big game and fail under pressure.
-          Get systems that generate evidence packs, enforce deterministic behavior, and let the work speak.
+      <h2>Featured: QuantumGuard</h2>
+      <div class="card">
+        <h3>Single verifier. Three answers only.</h3>
+        <p style="margin: 12px 0; color: var(--muted);">
+          Offline evidence verification under frozen <strong style="color: var(--text);">CONTRACT-v1</strong>.
+          No network. No wall-clock. No external trust inside the verifier.
         </p>
-        <a href="mailto:danpennic@gmail.com" class="cta" target="_blank" rel="noopener">Contact to buy</a>
-        <p class="cta-sub"><a class="ext" href="faq.html">FAQ</a> · <a class="ext" href="access.html">Access after purchase</a></p>
+        <div class="verdicts">
+          <span class="v-pass">PASS</span>
+          <span class="v-fail">FAIL</span>
+          <span class="v-ind">INDETERMINATE</span>
+        </div>
+        <p style="color: var(--muted);">Ed25519 v1. PQC/ML-DSA path is opt-in and not yet test-enforced. Not a post-quantum readiness claim.</p>
       </div>
+    </section>
+
+    <section>
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Seal work offline</strong> — tools emit CONTRACT-v1 evidence packs in the field.</li>
+        <li><strong>Verify offline</strong> — <code>qg verify</code> returns PASS, FAIL, or INDETERMINATE. Nothing else.</li>
+        <li><strong>Own the proof</strong> — pay once. Source contract stays free. No recurring lock-in on the verifier.</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Honest limits</h2>
+      <div class="card">
+        <p>Sealing proves a record is unchanged since sealing. It does not prove the record was true. It is not certification. Change one byte after sealing and verification fails. No network needed to check. No account needed to verify.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Proof is the product.</h2>
+      <p style="color: var(--muted); margin-bottom: 24px;">
+        Built for operators who ship work that has to stand up. Same inputs → same verdict. Runs without DNS, cloud, or phone home.
+      </p>
+      <a class="btn" href="https://github.com/danpennic-sys/quantumguard" target="_blank" rel="noopener">Open source core →</a>
     </section>
   </main>
 
   <footer>
     <div class="container">
-      <p>Operator Pages LLC · Missouri, USA</p>
-      <div class="links">
-        <a href="products/">Products</a>
-        <a href="docs/">Docs</a>
-        <a href="faq.html">FAQ</a>
-        <a href="access.html">Access</a>
-        <a href="mailto:danpennic@gmail.com" target="_blank" rel="noopener">Contact</a>
-        <a href="mailto:danpennic@gmail.com">Contact</a>
-      </div>
+      <p>Operator Pages LLC · Missouri, USA · <a href="mailto:danpennic@gmail.com">danpennic@gmail.com</a></p>
+      <p style="margin-top: 8px;">PROOF NOT PROMISE. ONE STANDARD. EVERY PRODUCT.</p>
     </div>
   </footer>
 </body>
 </html>
-
