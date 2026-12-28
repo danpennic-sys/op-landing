@@ -5,9 +5,14 @@ Public marketing site for **Operator Pages** — operatorpages.com
 **Stack:** static HTML (no build step)  
 **Hosts:** Cloudflare Pages (primary target) **and** GitHub Pages  
 **Featured product:** QuantumGuard + Operator Pack  
-**Stripe:** `https://buy.stripe.com/dRmaEYb5w2NT2cP2G50ZW03`
+**Stripe:** canonical ladder links below
 
-Read 2026-11-22. Live mode. No charge was sent. This single checkout includes two line items: Operator Pages at 49000 cents USD, one-time, and Quantomguard yearly at 149500 cents USD, billed once a year. Due today is both ($1,985), then $1,495 each year. The yearly product name is spelled Quantomguard on the Stripe price. Do not change this URL without updating every CTA.
+Current pricing — one ladder, pay once, no subscription:
+**One ladder, pay once. No subscription.**
+- Operator $49 → [Buy Operator](https://buy.stripe.com/4gMcN6b5wcot9FhfsR0ZW0b)
+- Command $149 → [Buy Command](https://buy.stripe.com/fZu14o5Lc4W1bNp5Sh0ZW09)
+- Agency $399 → [Buy Agency](https://buy.stripe.com/28E9AUflMgEJ3gT4Od0ZW0a)
+- Foundry $790 → [Buy Foundry](https://buy.stripe.com/aFa9AUflM0FL7x9fsR0ZW07)
 
 BinderSeal `$99` / `$249` / `$599` links on the product page are Stripe test mode (`livemode` false). They are not live charges.
 
