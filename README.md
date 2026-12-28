@@ -7,8 +7,8 @@ Public marketing site for **Operator Pages** — operatorpages.com
 **Featured product:** QuantumGuard + Operator Pack  
 **Stripe:** canonical ladder links below
 
-Current pricing — one ladder, pay once, no subscription:
-**One ladder, pay once. No subscription.**
+Current pricing — one ladder, pay once:
+**One ladder, pay once.**
 - Operator $49 → [Buy Operator](https://buy.stripe.com/4gMcN6b5wcot9FhfsR0ZW0b)
 - Command $149 → [Buy Command](https://buy.stripe.com/fZu14o5Lc4W1bNp5Sh0ZW09)
 - Agency $399 → [Buy Agency](https://buy.stripe.com/28E9AUflMgEJ3gT4Od0ZW0a)
