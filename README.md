@@ -1,18 +1,21 @@
 # op-landing
 
+> **Sales paused — no checkout is open.** Operator Pages pulled public listings on 2027-01-01 until complete and honest. Pricing below is a dated record only; do not attempt to buy. Contact: danpennic@gmail.com
+
+
 Public marketing site for **Operator Pages** — operatorpages.com
 
 **Stack:** static HTML (no build step)  
 **Hosts:** Cloudflare Pages (primary target) **and** GitHub Pages  
 **Featured product:** QuantumGuard + Operator Pack  
-**Stripe:** canonical ladder links below
+**Stripe:** ladder links paused below
 
-Current pricing — one ladder, pay once:
+Dated pricing (sales paused) — one ladder, pay once:
 **One ladder, pay once.**
-- Operator $49 → [Buy Operator](https://buy.stripe.com/4gMcN6b5wcot9FhfsR0ZW0b)
-- Command $149 → [Buy Command](https://buy.stripe.com/fZu14o5Lc4W1bNp5Sh0ZW09)
-- Agency $399 → [Buy Agency](https://buy.stripe.com/28E9AUflMgEJ3gT4Od0ZW0a)
-- Foundry $790 → [Buy Foundry](https://buy.stripe.com/aFa9AUflM0FL7x9fsR0ZW07)
+- Operator $49 → Buy Operator — sales paused
+- Command $149 → Buy Command — sales paused
+- Agency $399 → Buy Agency — sales paused
+- Foundry $790 → Buy Foundry — sales paused
 
 BinderSeal `$99` / `$249` / `$599` links on the product page are Stripe test mode (`livemode` false). They are not live charges.
 
